@@ -11,6 +11,7 @@ export AWS_REGION=us-east-1
 
 echo "Step 1: Creating S3 bucket for kops state..."
 aws s3 mb $KOPS_STATE_STORE --region $AWS_REGION
+#mb means make bucket
 
 echo "Step 2: Creating cluster config..."
 kops create cluster \
